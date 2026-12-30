@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sea" gradientUnits="userSpaceOnUse" x1="270" y1="100" x2="690" y2="924">
+      <stop stop-color="#11666E"/><stop offset=".54" stop-color="#063341"/><stop offset="1" stop-color="#051A29"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feDropShadow dy="14" dx="0" stdDeviation="13" flood-opacity=".26"/>
+    </filter>
+    <filter id="lift" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feDropShadow dy="10" dx="0" stdDeviation="8" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#sea)" filter="url(#shadow)"/>
+  <rect x="102" y="102" width="820" height="820" rx="188" fill="none" stroke="white" stroke-opacity=".32" stroke-width="4"/>
+  <g transform="translate(512 512) rotate(-7.45)" filter="url(#lift)">
+    <path d="M212 -129 C54 -272 -151 -178 -265 0 C-115 244 146 222 258 0 H139" fill="none" stroke="white" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-15" cy="0" r="70" fill="#70FFD6"/>
+  </g>
+</svg>
