@@ -6,8 +6,8 @@ Select. Ask. Done. — macOS 26+ 菜单栏划词助手。
 
 ## 安装
 
-1. 从 [Releases](https://github.com/ywfsw/Glance/releases) 下载 `Glance-v0.0.1-beta-macOS.zip` 并解压。
-2. 将 `Glance.app` 拖入「应用程序」，首次打开时右键选择「打开」；若提示无法验证开发者，在「系统设置 → 隐私与安全性」中允许，或执行 `xattr -dr com.apple.quarantine /Applications/Glance.app`。
+1. 从 [Releases](https://github.com/ywfsw/Glance/releases) 下载 `Glance-v0.0.1-beta-macOS.dmg`，双击挂载，把 `Glance` 拖到 `Applications` 快捷方式（也可下载同名 `.zip` 解压后移动 `Glance.app`）。
+2. 首次打开时右键选择「打开」；若提示无法验证开发者，在「系统设置 → 隐私与安全性」中允许，或执行 `xattr -dr com.apple.quarantine /Applications/Glance.app`。
 3. 在菜单栏打开「设置 → 通用」，启用划词工具栏，并按提示在「系统设置 → 隐私与安全性 → 辅助功能」授权。
 
 提供的是本地开发签名构建（未公证），仅用于试用；正式分发需自行配置 Developer ID 签名与公证。
